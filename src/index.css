@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@plugin "daisyui";
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  --color-primary: #3B82F6;
+  --color-secondary: #10B981;
+}
+
+.btn-primary {
+  background: linear-gradient( to right, #3B82F6, #10B981);
+  color: var(--color-primary-content);
+  font-family: "Inter", sans-serif;
+}
+
+
+.btn-primary:hover {
+  @apply opacity-90;
+}
+
+.inter-font{
+  font-family: "Inter", sans-serif;
+}
+.active{
+  color: #10B981;
+}
